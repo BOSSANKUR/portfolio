@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ankur Singh | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <!-- Side Bar -->
+      <aside class="sidebar">
+        <!-- Profile -->
+        <div class="profile">
+          <div class="avatar-ring">
+            <img src="1759834193392.jpg" alt="Ankur Singh" />
+          </div>
+          <h2 id="profile-name">Ankur Singh</h2>
+          <p class="role-badge"><span id="typed-role">Full Stack Developer</span><span class="cursor">|</span></p>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Open to Opportunities</span>
+          </div>
+        </div>
+
+        <!-- Contacts -->
+        <div class="contacts" id="contacts-container">
+          <!-- Populated dynamically from script.js -->
+        </div>
+
+        <!-- Social -->
+        <div class="social" id="social-container">
+          <!-- Populated dynamically from script.js -->
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Navigation -->
+        <div id="navigation">
+          <nav id="main-nav">
+            <a href="#about" class="nav-link active" data-section="about">About</a>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+            <a href="#education" class="nav-link" data-section="education">Education</a>
+            <a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a>
+            <a href="#contact-form-section" class="nav-link" data-section="contact-form-section">Contact</a>
+          </nav>
+        </div>
+
+        <!-- About -->
+        <section id="about" class="section">
+          <h1>About Me</h1>
+          <div class="line"></div>
+          <div id="about-content">
+            <!-- Populated dynamically from script.js -->
+          </div>
+          <div class="stats-grid" id="stats-container">
+            <!-- Populated dynamically from script.js -->
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+          <div class="section-header">
+            <div>
+              <h1>My Skills</h1>
+              <div class="skillline"></div>
+            </div>
+            <div class="filter-tabs" id="skill-filters">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+          <div class="grid-container" id="skills-grid">
+            <!-- Populated dynamically from script.js -->
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section">
+          <h1>Education</h1>
+          <div class="line"></div>
+          <div id="education-list">
+            <!-- Populated dynamically from script.js -->
+          </div>
+        </section>
+
+        <!-- Portfolio -->
+        <section id="portfolio" class="section">
+          <div class="section-header">
+            <div>
+              <h1>Portfolio</h1>
+              <div class="linenn"></div>
+            </div>
+            <div class="filter-tabs" id="project-filters">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+          <div class="project-container" id="projects-grid">
+            <!-- Populated dynamically from script.js -->
+          </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact-form-section" class="section">
+          <h1>Get In Touch</h1>
+          <div class="line"></div>
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="sender-email">Your Email</label>
+                <input type="email" id="sender-email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" rows="4" placeholder="Let's build something together..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="modal-overlay" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+        <img id="modal-img" src="" alt="" />
+        <div class="modal-body">
+          <span class="modal-category" id="modal-category"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-desc"></p>
+          <div class="modal-tech" id="modal-tech"></div>
+          <div class="modal-actions" id="modal-actions"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
