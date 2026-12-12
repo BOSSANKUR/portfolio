@@ -35,7 +35,7 @@ const portfolioData = {
     socials: [
       {
         name: "GitHub",
-        url: "https://github.com/",
+        url: "https://github.com/BOSSANKUR",
         icon: "https://cdn-icons-png.flaticon.com/128/25/25231.png",
       },
       {
@@ -88,6 +88,20 @@ const portfolioData = {
   ],
 
   projects: [
+    {
+      id: "civic-issue-reporter",
+      title: "Civic Issue Reporter",
+      category: "Frontend",
+      shortDesc:
+        "Interactive civic incident feed & KPI dashboard with Leaflet.js map, GPS pin-drop, and admin triage.",
+      fullDesc:
+        "A responsive civic issue reporting web app featuring a live KPI summary dashboard, interactive Leaflet.js map with status-colored markers and pin-drop picker, GPS location support, photo upload preview, community upvoting, priority sorting, and a Responder/Admin mode for status triage (Reported, In Progress, Resolved) with CSV export.",
+      image:
+        "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80",
+      tech: ["HTML5", "CSS3", "JavaScript", "Leaflet.js"],
+      liveUrl: "#",
+      repoUrl: "https://github.com/BOSSANKUR/civic-issue-reporter",
+    },
     {
       id: "ecommerce-mern",
       title: "Full Stack E-Commerce Platform",
